@@ -195,7 +195,7 @@ test("registers kilocode provider once and refreshes cache from live raw respons
 
   assert.deepEqual(
     getCachedPiModels().map((model) => model.id),
-    ["demo/free-model:free"],
+    ["demo/paid-model", "demo/free-model:free"],
   );
 
   assert.equal(pi.providerCalls.length, 1);

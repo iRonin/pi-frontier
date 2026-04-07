@@ -157,7 +157,7 @@ export function filterFreeModels(raw: KiloModel[]): KiloModel[] {
 let updateInFlight: Promise<void> | null = null;
 
 export function getCachedPiModels(): ProviderModelConfig[] {
-  return convertToPiModels(filterFreeModels(readCache()?.data.data ?? []));
+  return convertToPiModels(readCache()?.data.data ?? []);
 }
 
 async function updateCachedPiModels() {
